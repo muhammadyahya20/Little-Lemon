@@ -1,20 +1,32 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
 }
 
 .header {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding-left: 70px;
-    padding-right: 70px;
-    align-items: center;
     background-color: #ffffff;
     height: 75px;
 }
 
-.hamburger{
+.header-inner {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 70px;
+}
+
+.hamburger {
     display: none;
     height: 30px;
     width: 30px;
@@ -24,31 +36,38 @@
     color: #fff;
 }
 
-.headernavli{
+.headernavli {
     display: flex;
     flex-direction: row;
     gap: 25px;
     list-style: none;
 }
 
-.headernavli a{
+.headernavli a {
     display: flex;
     font-weight: 400;
     text-decoration: none;
     color: #282828;
 }
 
-.headernavli a:hover{
+.headernavli a:hover {
     color: #F4CE14;
-    
 }
 
-.hero{
+.hero {
     background-color: #495E57;
+    width: 100%;
+}
+
+.hero-inner {
     display: flex;
-    padding: 50px 70px 50px 70px;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 50px 70px;
+    gap: 40px;
 }
 
 h5,
@@ -57,7 +76,7 @@ p {
     font-size: clamp(14px, 2vw, 16px);
 }
 
-h1{
+h1 {
     color: #F4CE14;
     font-size: clamp(24px, 4vw, 36px);
 }
@@ -72,7 +91,7 @@ h1{
     font-weight: 600;
 }
 
-.heroleft{
+.heroleft {
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -80,22 +99,30 @@ h1{
     max-width: 400px;
 }
 
-.heroimg{
+.heroimg {
     width: 550px;
+    max-width: 100%;
     height: auto;
     border-radius: 20px;
 }
 
-.footer{
+.footer {
+    background-color: #495E57;
+    width: 100%;
+}
+
+.footer-inner {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    padding: 50px 70px 50px 70px;
     align-items: flex-start;
-    background-color: #495E57;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 50px 70px;
 }
 
-.footerlogo{
+.footerlogo {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -112,7 +139,7 @@ h1{
     color: #F4CE14;
 }
 
-.footerli a{
+.footerli a {
     display: flex;
     align-items: flex-start;
     font-weight: 400;
@@ -120,70 +147,238 @@ h1{
     color: #fff;
 }
 
-.footerli a:hover{
+.footerli a:hover {
     color: #F4CE14;
-    
 }
 
-.footernav{
+.footernav {
     display: flex;
     flex-direction: row;
     gap: 50px;
 }
 
-@media (max-width: 768px) {
-    .hamburger{
-        display: block;
-    }
-    .headernavli{
-        display: none;
-    }
-    .header {
-    padding-left: 40px;
-    padding-right: 40px;
-    }
-    .footer{
+.card {
+    display: flex;
     flex-direction: column;
+    width: 100%;
+    max-width: 350px;
+    gap: 20px;
+    border: 1px solid rgb(214, 214, 214);
+    border-radius: 20px;
+}
+
+.cardtitle {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.card img {
+    border-radius: 20px 20px 0 0;
+}
+
+.ctitle {
+    color: #495E57;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.cprice {
+    color: #D76B2D;
+    font-weight: 600;
+}
+
+.cdescription {
+    color: rgb(85, 85, 85);
+    padding: 0 20px;
+}
+
+.cardbtn {
+    display: flex;
+    background-color: transparent;
+    border: none;
+    justify-content: flex-start;
+    padding: 0 20px 20px 20px;
+    gap: 5px;
+    color: #495E57;
+    font-weight: 600;
+}
+
+.specialcards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.specialsec {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 50px 70px;
+    gap: 30px;
+}
+
+.special {
+    display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 35px 40px 35px 40px;
-    gap: 35px;
+    width: 100%;
+}
+
+.specialtag {
+    color: #495E57;
+}
+
+.specialhead {
+    color: #495E57;
+}
+.specialbtn{
+    background-color: #F4CE14;
+    color: #282828;
+    border: none;
+    border-radius: 20px;
+    height: 35px;
+    width: 200px;
+    font-weight: 600;
+}
+
+.specialtl{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.testimonialcard{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    border: 1px solid rgb(214, 214, 214);
+    max-width: 360px;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: #fff;
+}
+
+.testimonialstars{
+    color: #F4CE14;
+}
+
+.testimonialdescription{
+    color: rgb(85, 85, 85);
+}
+
+.testimonialname{
+    color: #495E57;
+    font-weight: 600;
+}
+
+.testimonials{
+    background-color: #495E57;
+    width: 100%;
+}
+
+.testimonials-inner {
+    display: flex;
+    flex-direction:column;
+    gap:25px;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 70px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.testcards{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+}
+
+.testtl{
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    gap: 10px;
+}
+
+@media (max-width: 768px) {
+    .hamburger {
+        display: block;
     }
 
-    .footerlogo{
-    align-items: center;
-    text-align: center;
+    .headernavli {
+        display: none;
+    }
+
+    .header-inner {
+        padding: 0 40px;
+    }
+
+    .hero-inner {
+        flex-direction: column;
+        padding: 35px 20px;
+        gap: 35px;
+    }
+
+    .heroleft {
+        align-items: center;
+        text-align: center;
+    }
+
+    .heroimg {
+        width: 85vw;
+    }
+
+    .specialsec {
+        padding: 35px 20px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: center;
+        padding: 35px 40px;
+        gap: 35px;
+    }
+
+    .footerlogo {
+        align-items: center;
+        text-align: center;
     }
 
     .footerli {
-    
-    align-items: center;
+        align-items: center;
     }
 
-    .footernav{
-    display: flex;
-    flex-direction: column;
-    gap: 35px;
+    .footernav {
+        flex-direction: column;
+        gap: 35px;
     }
 
-    .hero{
+    .special {
     flex-direction: column;
-    padding: 35px 20px 35px 20px;
-    justify-content: space-between;
-    align-items: center;
-    gap: 35px;
-}
-
-.heroleft{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     gap: 15px;
     text-align: center;
-}
+    }
 
-.heroimg{
-    width: 85vw;
-}
+    .testimonials-inner {
+    padding: 35px 20px;
+    width: auto;
+    }
 
+    .testcards{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .testtl{
+        text-align: center;
+        align-self: center;
+    }
 }
