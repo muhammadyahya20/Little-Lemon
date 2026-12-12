@@ -81,17 +81,6 @@ h1 {
     font-size: clamp(24px, 4vw, 36px);
 }
 
-.herobtn {
-    background-color: #F4CE14;
-    color: #282828;
-    border: none;
-    border-radius: 20px;
-    height: 35px;
-    width: 200px;
-    font-weight: 600;
-    transition: background-color 0.2s ease;
-}
-
 .heroleft {
     display: flex;
     flex-direction: column;
@@ -240,16 +229,6 @@ h1 {
 .specialhead {
     color: #495E57;
 }
-.specialbtn{
-    background-color: #F4CE14;
-    color: #282828;
-    border: none;
-    border-radius: 20px;
-    height: 35px;
-    width: 200px;
-    font-weight: 600;
-    transition: background-color 0.2s ease;
-}
 
 .specialtl{
     display: flex;
@@ -336,17 +315,6 @@ h1 {
     max-width: 500px;
 }
 
-.storybtn{
-    background-color: #F4CE14;
-    color: #282828;
-    border: none;
-    border-radius: 20px;
-    height: 35px;
-    width: 200px;
-    font-weight: 600;
-    transition: background-color 0.2s ease;
-}
-
 .story h5 {
     color: #495E57;
 }
@@ -377,16 +345,6 @@ h1 {
     gap: 15px;
 }
 
-.tablebtn{
-    background-color: #F4CE14;
-    color: #282828;
-    border: none;
-    border-radius: 20px;
-    height: 35px;
-    width: 200px;
-    font-weight: 600;
-    transition: background-color 0.2s ease;
-}
 .table h1{
     color: #495E57;
 }
@@ -394,16 +352,30 @@ h1 {
     color: rgb(85, 85, 85);
 }
 
-.herobtn:hover,
-.herobtn:focus-visible,
-.specialbtn:hover,
-.specialbtn:focus-visible,
-.storybtn:hover,
-.storybtn:focus-visible,
-.tablebtn:hover,
-.tablebtn:focus-visible{
-    background-color: #c7a708;
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F4CE14;
+    color: #282828;
+    text-decoration: none;
+    border: none;
+    border-radius: 20px;
+    height: 35px;
+    width: 200px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
 }
+
+.btn:hover,
+.btn:focus-visible{
+    background-color: #c4a610;
+}
+
+#tablebtn{
+    align-self: center;
+}
+
 
 @media (max-width: 786px) {
     .hamburger {

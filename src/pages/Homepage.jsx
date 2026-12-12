@@ -3,10 +3,11 @@ import Salad from "../assets/Greek-salad.png"
 import Card from "../components/Card"
 import Bru from "../assets/Bruschetta.png"
 import Lemon from "../assets/Lemon-cheesecake.png"
-import TestimonialCard from "./TestimonialCard"
+import TestimonialCard from "../components/TestimonialCard"
 import Story from "../assets/Story.png"
+import { Link } from "react-router-dom"
 
-export default function Main() {
+export default function Homepage() {
     return (
         <main>
             <section className="hero">
@@ -15,7 +16,7 @@ export default function Main() {
                         <h5>CHICAGO • MEDITERRANEAN CUISINE</h5>
                         <h1>Little Lemon Resturant</h1>
                         <p>Experience the flavours of the Mediterranean, where fresh ingredients, cherished traditions and a modern touch come together. Every dish is made to bring people together and make every visit memorable.</p>
-                        <button className="herobtn">Reserve a table</button>
+                        <Link to={"/booking"} className="btn">Reserve a Table</Link>
                     </div>
                     <aside className="heroright">
                         <img src={Hero} alt="Delicious Mediterranean Chicken" className="heroimg" />
@@ -28,7 +29,7 @@ export default function Main() {
                         <h5 className="specialtag">FRESH FROM OUR KITCHEN</h5>
                         <h1 className="specialhead">This week's specials</h1>
                     </div>
-                    <button className="specialbtn">View Full Menu</button>
+                    <Link to={"/booking"} className="btn">Reserve a Table</Link>
                 </div>
                 <div className="specialcards">
                     <Card image={Salad} imagealt="A delicious salad" title="Greek salad" price="$12.99" description="Crisp greens, tomatoes, olives and feta with our house dressing." />
@@ -55,7 +56,7 @@ export default function Main() {
                         <h5>OUR STORY</h5>
                         <h1>A little taste of the Mediterranean</h1>
                         <p>Little Lemon brings people together over food made with care. Inspired by the flavours and traditions of the Mediterranean, our kitchen pairs familiar favourites with a fresh, modern touch. From a quick lunch to a relaxed dinner with friends, there's always a seat waiting for you.</p>
-                        <button className="storybtn">Discover Our Story</button>
+                        <Link to={"/booking"} className="btn">Reserve a Table</Link>
                     </div>
                     <aside className="storyright">
                         <img src={Story} alt="Delicious Mediterranean Chicken" className="heroimg" />
@@ -65,10 +66,10 @@ export default function Main() {
             <section className="table">
                 <div className="table-inner">
                     <div className="tableleft">
-                    <h1>Your table is waiting</h1>
-                    <p>Planning a lunch, dinner or a special get-together? Reserve your table in just a few clicks.</p>
-                </div>
-                <button className="tablebtn">Book a table</button>
+                        <h1>Your table is waiting</h1>
+                        <p>Planning a lunch, dinner or a special get-together? Reserve your table in just a few clicks.</p>
+                    </div>
+                    <Link to={"/booking"} className="btn" id="tablebtn">Reserve a Table</Link>
                 </div>
             </section>
         </main>

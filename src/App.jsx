@@ -1,15 +1,20 @@
 import Header from "./components/Header"
 import Footer from "./components/Footer"
-import Main from "./components/Main"
+import Homepage from "./pages/Homepage"
 import "./App.css"
+import { BrowserRouter, Routes, Route } from "react-router-dom"
+import BookingPage from "./pages/Booking"
 
 function App() {
   return (
-    <>
-      <Header/>
-      <Main/>
-      <Footer/>
-    </>
+    <BrowserRouter>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Homepage />} />
+        <Route path="/booking" element={<BookingPage/>} />
+      </Routes>
+      <Footer />
+    </BrowserRouter>
   )
 }
 
