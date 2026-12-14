@@ -3,7 +3,8 @@ import Footer from "./components/Footer"
 import Homepage from "./pages/Homepage"
 import "./App.css"
 import { BrowserRouter, Routes, Route } from "react-router-dom"
-import BookingPage from "./pages/Booking"
+import BookingPage from "./pages/BookingPage"
+
 
 function App() {
   return (

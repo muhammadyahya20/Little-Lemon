@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.slots {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 35px 70px 0px 70px;
+    max-width: 1440px;
+}
+
+.avslots {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.avslots-inner {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(250, 250, 250);
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 25px;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 25px;
+    justify-content: center;
+}
+
+.avtime {
+    border: 1px solid rgb(214, 214, 214);
+    padding: 10px 50px;
+    border-radius: 25px;
+    background-color: #fff;
+
+}
+
+.availabletimes p {
+    color: #282828;
+}
+
+.boslots {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.boslots-inner,
+.boslots-inner-c {
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(250, 250, 250);
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 25px;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 25px;
+    justify-content: center;
+}
+
+.botime {
+    background-color: #495E57;
+    padding: 10px 50px;
+    border-radius: 25px;
+
+}
+
+.boslots-inner-c p {
+    color: rgb(155, 155, 155);
+}
+
+.mainbody {
+    display: flex;
+    flex-direction: column;
+    max-width: 1440px;
+    margin: 0 auto;
+    
+}
+
+.form-out {
+    display: flex;
+    flex-direction: column;
+    padding: 35px 70px;
+    gap: 15px;
+    width: 100%;
+    
+}
+
+form {
+    background-color: rgb(250, 250, 250);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 100%;
+    padding: 25px;
+    border-radius: 10px;
+    width: 100%;
+}
+
+form p {
+    color: #686868;
+    font-size: small;
+    margin-top: 5px;
+}
+
+input,
+select {
+    border: 1px solid rgb(214, 214, 214);
+    width: 100%;
+    height: 45px;
+    border-radius: 10px;
+    margin-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    position: relative;
+}
+
+input:hover,
+select:hover,
+input:focus-visible,
+select:focus-visible {
+    outline: 1px solid #495E57;
+    border: 1px solid #495E57;
+}
+
+.formbtn:enabled{
+    background-color: #F4CE14;
+    border: none;
+    height: 45px;
+    margin-top: 10px;
+    border-radius: 10px;
+    color: #282828;
+    font-weight: 700;
+}
+
+.formbtn{
+    border: none;
+    height: 45px;
+    margin-top: 10px;
+    border-radius: 10px;
+    color: #282828;
+    font-weight: 700;
+}
+
+form sup {
+    color: red;
+}
+
+
+@media (max-width: 786px) {
+    .slots {
+        padding: 20px 30px;
+        text-align: center;
+    }
+
+    .avslots-inner {
+        gap: 20px;
+    }
+
+    .form-out {
+        padding: 20px 30px;
+        
+    }
+
+}
