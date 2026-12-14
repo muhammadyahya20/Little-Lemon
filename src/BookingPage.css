@@ -81,7 +81,7 @@
     flex-direction: column;
     max-width: 1440px;
     margin: 0 auto;
-    
+
 }
 
 .form-out {
@@ -90,7 +90,7 @@
     padding: 35px 70px;
     gap: 15px;
     width: 100%;
-    
+
 }
 
 form {
@@ -130,7 +130,7 @@ select:focus-visible {
     border: 1px solid #495E57;
 }
 
-.formbtn:enabled{
+.formbtn:enabled {
     background-color: #F4CE14;
     border: none;
     height: 45px;
@@ -140,7 +140,7 @@ select:focus-visible {
     font-weight: 700;
 }
 
-.formbtn{
+.formbtn {
     border: none;
     height: 45px;
     margin-top: 10px;
@@ -151,6 +151,37 @@ select:focus-visible {
 
 form sup {
     color: red;
+}
+
+.confirm {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(245, 245, 245);
+    border-radius: 10px;
+    font-weight: 600;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 125px 20px 125px 20px;
+    gap: 35px;
+}
+
+.confirm img {
+    width: 50px;
+}
+
+.confirm p,
+.confirm-out h1 {
+    color: #495E57;
+}
+
+.confirm-out {
+    display: flex;
+    flex-direction: column;
+    padding: 35px 70px;
+    gap: 35px;
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 
@@ -166,7 +197,19 @@ form sup {
 
     .form-out {
         padding: 20px 30px;
-        
+
+    }
+
+    .confirm {
+        padding: 75px 20px 75px 20px;
+        gap: 25px;
+    }
+
+    .confirm-out {
+        text-align: center;
+        padding: 20px 30px;
+        gap: 25px;
+
     }
 
 }

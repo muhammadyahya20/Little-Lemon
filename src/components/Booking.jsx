@@ -13,11 +13,16 @@ export default function Booking(props) {
             </section>
             <section aria-label="Booked Time Slots" className="boslots">
                 <h2>Your Booked Slot</h2>
-                {props.bookedTimes.length > 0 ? <div className="boslots-inner">
+                {props.bookedTimes.length > 0 ? 
+                <>
+                <div className="boslots-inner">
                     {props.bookedTimes.map(time => (
                     <div className="bookedtimes" key={time}><p className="botime" >{time}</p></div>
                 ))}
-                </div> : <div className="boslots-inner-c"><p>You dont have any reserved slots for this date</p></div> }
+                
+                </div> 
+                </>
+                 : <div className="boslots-inner-c"><p>You dont have any reserved slots for this date</p></div> }
                 
             </section>
         </div>

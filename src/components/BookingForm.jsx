@@ -22,10 +22,11 @@ export default function BookingForm(props) {
     const submitHandle = (event) => {
         event.preventDefault()
         console.log(table);
-        if (submitAPI(table)) {
+        if (props.formSubmission(table)) {
             props.dispatch({
                 type: "booked",
-                time: table.time
+                time: table.time,
+                date: table.date
             })
             setTable({
                 date: "",
