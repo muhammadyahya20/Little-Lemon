@@ -110,7 +110,7 @@ export default function BookingForm(props) {
 
                 {/* Date field: updates the form state and available slots. */}
                 <div>
-                    <label htmlFor="date">Please select the date</label><sup>*</sup>
+                    <label htmlFor="date">Please select the date </label><sup>*</sup>
 
                     <input
                         type="date"
@@ -139,7 +139,7 @@ export default function BookingForm(props) {
                 {/* Time field: displays the available times for the selected date.
                     Its value is synchronized with the shared selectedTime state. */}
                 <div>
-                    <label htmlFor="time">Please select the time</label><sup>*</sup>
+                    <label htmlFor="time">Please select the time </label><sup>*</sup>
 
                     <select
                         name="time"
@@ -162,7 +162,7 @@ export default function BookingForm(props) {
 
                 {/* Guest field: accepts a number between 1 and 10. */}
                 <div>
-                    <label htmlFor="guest">Number of guests</label><sup>*</sup>
+                    <label htmlFor="guest">Number of guests </label><sup>*</sup>
 
                     <input
                         type="number"
@@ -182,7 +182,7 @@ export default function BookingForm(props) {
 
                 {/* Occasion field: lets the user choose the reservation occasion. */}
                 <div>
-                    <label htmlFor="occasion">Please select the occasion</label><sup>*</sup>
+                    <label htmlFor="occasion">Please select the occasion </label><sup>*</sup>
 
                     <select
                         name="occasion"

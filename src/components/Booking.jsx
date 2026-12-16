@@ -23,6 +23,8 @@ export default function Booking(props) {
                                 // Otherwise, apply only the default avtime class.
                                 className={props.selectedTime === time ? "avtime selected" : "avtime"}
 
+                                aria-label="On Click"
+
                                 // key helps React identify each button in the rendered list.
                                 key={time}
 

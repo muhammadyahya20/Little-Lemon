@@ -1,5 +1,5 @@
 
-import { fireEvent, render, screen } from "@testing-library/react"
+import { fireEvent, getByLabelText, render, screen } from "@testing-library/react"
 import { afterEach, describe, expect, test, vi } from "vitest"
 import { MemoryRouter } from "react-router-dom"
 
@@ -276,4 +276,127 @@ describe("The unit tests for BookingForm", () => {
             }
         ])
     })
+
+    // Test9
+    test("Input fields have correct attributes", () => {
+
+        // Render BookingForm with an empty list of available times.
+        // We only need to inspect the HTML attributes, so no user interaction is required.
+        render(
+            <BookingForm
+                availableTimes={[]}
+                dispatch={() => { }}
+            />
+        )
+
+        // Find each form field using its associated label.
+        const date = screen.getByLabelText("Please select the date")
+        const time = screen.getByLabelText("Please select the time")
+        const guest = screen.getByLabelText("Number of guests")
+        const occasion = screen.getByLabelText("Please select the occasion")
+
+        // Verify that the date input uses the correct HTML5 input type.
+        expect(date).toHaveAttribute("type", "date")
+
+        // Verify that the date field is required.
+        expect(date).toBeRequired()
+
+        // Verify that the time dropdown is required.
+        expect(time).toBeRequired()
+
+        // Verify that the guest input only accepts numbers between 1 and 10.
+        expect(guest).toHaveAttribute("min", "1")
+        expect(guest).toHaveAttribute("max", "10")
+
+        // Verify that the guest field uses the number input type.
+        expect(guest).toHaveAttribute("type", "number")
+
+        // Verify that the guest field is required.
+        expect(guest).toBeRequired()
+
+        // Verify that the occasion dropdown is required.
+        expect(occasion).toBeRequired()
+    })
+
+
+    // Test10
+    test("Test to see if the form is valid", () => {
+
+        // Render BookingForm with 17:30 as an available reservation time.
+        // setSelectedTime and formSubmission are mock functions required by BookingForm.
+        render(
+            <BookingForm
+                availableTimes={["17:30"]}
+                dispatch={() => { }}
+                setSelectedTime={vi.fn(() => "")}
+                formSubmission={vi.fn(() => "")}
+            />
+        )
+
+        // Find the booking form fields using their associated labels.
+        const selectDate = screen.getByLabelText("Please select the date")
+        const selectTime = screen.getByLabelText("Please select the time")
+        const selectGuest = screen.getByLabelText("Number of guests")
+        const selectEvent = screen.getByLabelText("Please select the occasion")
+
+        // Find the Reserve Now button using its accessible role and name.
+        const formbtn = screen.getByRole("button", { name: "Reserve Now" })
+
+        // Simulate the user selecting a reservation date.
+        fireEvent.change(selectDate, { target: { value: "2026-12-17" } })
+
+        // Simulate the user selecting an available reservation time.
+        fireEvent.change(selectTime, { target: { value: "17:30" } })
+
+        // Simulate the user entering the number of guests.
+        fireEvent.change(selectGuest, { target: { value: "2" } })
+
+        // Simulate the user selecting a reservation occasion.
+        fireEvent.change(selectEvent, { target: { value: "birthday" } })
+
+        // Verify that the button becomes enabled when all required fields have values.
+        expect(formbtn).toBeEnabled()
+    })
+
+
+    // Test11
+    test("Test to see if the form is invalid", () => {
+
+        // Render BookingForm with 17:30 as an available reservation time.
+        // setSelectedTime and formSubmission are mock functions required by BookingForm.
+        render(
+            <BookingForm
+                availableTimes={["17:30"]}
+                dispatch={() => { }}
+                setSelectedTime={vi.fn(() => "")}
+                formSubmission={vi.fn(() => "")}
+            />
+        )
+
+        // Find the booking form fields using their associated labels.
+        const selectDate = screen.getByLabelText("Please select the date")
+        const selectTime = screen.getByLabelText("Please select the time")
+        const selectGuest = screen.getByLabelText("Number of guests")
+        const selectEvent = screen.getByLabelText("Please select the occasion")
+
+        // Find the Reserve Now button.
+        const formbtn = screen.getByRole("button", { name: "Reserve Now" })
+
+        // Simulate the user selecting a reservation date.
+        fireEvent.change(selectDate, { target: { value: "2026-12-17" } })
+
+        // Simulate the user selecting an available reservation time.
+        fireEvent.change(selectTime, { target: { value: "17:30" } })
+
+        // Simulate the user entering the number of guests.
+        fireEvent.change(selectGuest, { target: { value: "2" } })
+
+        // Leave the occasion field empty to simulate an incomplete form.
+        fireEvent.change(selectEvent, { target: { value: "" } })
+
+        // Verify that the button remains disabled when a required field is empty.
+        expect(formbtn).toBeDisabled()
+    })
 })
+
+

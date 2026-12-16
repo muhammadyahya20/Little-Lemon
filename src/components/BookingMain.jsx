@@ -234,7 +234,7 @@ export default function BookingMain() {
 
 
     return (
-        <div className="mainbody">
+        <main className="mainbody">
 
             {/* Booking displays available and booked reservation slots. */}
             {/* selectedTime and setSelectedTime allow it to update the shared selection. */}
@@ -258,6 +258,6 @@ export default function BookingMain() {
                 dispatch={dispatch}
             />
 
-        </div>
+        </main>
     )
 }

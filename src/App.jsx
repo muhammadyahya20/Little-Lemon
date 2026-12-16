@@ -5,6 +5,7 @@ import "./App.css"
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 import BookingPage from "./pages/BookingPage"
 import ConfirmationPage from "./pages/ConfirmationPage"
+import About from "./pages/About"
 
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
         <Route path="/" element={<Homepage />} />
         <Route path="/booking" element={<BookingPage/>} />
         <Route path="/booking-confirmed" element={<ConfirmationPage />} />
+        <Route path="/about" element={<About/>}/>
       </Routes>
       <Footer />
     </BrowserRouter>

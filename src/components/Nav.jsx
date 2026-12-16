@@ -15,9 +15,9 @@ export default function Nav() {
             </button>
             {isOpen ? <div className="mobile-navigation" id="mobile-navigation">
                 <ul >
-                    <li><Link to={"/"}>Home</Link></li>
-                    <li><Link to={"/about"}>About</Link></li>
-                    <li><Link to={"/booking"}>Booking</Link></li>
+                    <li><Link to={"/"} onClick={()=> setIsOpen(!isOpen)}>Home</Link></li>
+                    <li><Link to={"/about"} onClick={()=> setIsOpen(!isOpen)}>About</Link></li>
+                    <li><Link to={"/booking"} onClick={()=> setIsOpen(!isOpen)}>Booking</Link></li>
                 </ul>
             </div> : null}
             <ul className="headernavli">
