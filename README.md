@@ -1,16 +1,103 @@
-# React + Vite
+# 🍋 Little Lemon Restaurant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive restaurant website built as part of the **Meta Front-End Developer Professional Certificate** on Coursera.
 
-Currently, two official plugins are available:
+Little Lemon is a fictional family-owned Mediterranean restaurant based in Chicago. The website allows visitors to explore the restaurant, learn about its story, browse the experience, and make table reservations.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- **Homepage:** Restaurant introduction and featured content.
+- **About Page:** Information about Little Lemon's story and philosophy.
+- **Table Reservations:** Interactive reservation form.
+- **Available Time Slots:** Displays available reservation times based on the selected date.
+- **Booking Confirmation:** Confirmation page displaying reservation details.
+- **Form Validation:** HTML5 validation and disabled submit button until required fields are completed.
+- **Local Storage:** Saves reservation data in the browser.
+- **Responsive Design:** Layout adapted for different screen sizes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- HTML5
+- CSS3
+- JavaScript
+- React
+- React Router
+- React Testing Library
+- Vitest
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🧪 Testing
+
+The project uses Vitest and React Testing Library to test important functionality, including:
+
+- Component rendering
+- Initial reservation state
+- Available time slot updates
+- Booking and date changes
+- Form validation
+- Local Storage functionality
+- Reservation submission flow
+
+Run the tests using:
+
+```bash
+npm run test
+```
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd little-lemon
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL provided by Vite in your browser.
+
+## 📚 Learning Objectives
+
+This project was developed to practice and strengthen my understanding of:
+
+- React components and props
+- State management with `useState` and `useReducer`
+- React Hooks, including `useEffect`
+- React Router and navigation
+- Form handling and validation
+- Local Storage
+- Accessibility and semantic HTML
+- Unit and integration testing
+
+## 🎓 Course
+
+**Meta Front-End Developer Professional Certificate**
+
+Part of the coursework on Coursera.
+
+---
+
+**Built with 🍋 and React.**
