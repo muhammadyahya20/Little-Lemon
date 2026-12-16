@@ -41,12 +41,18 @@
 
 }
 
+.avtime.selected{
+    background-color: #495E57;
+    color: #fff;
+    font-weight: 600;
+}
+
 .availabletimes p {
     color: #282828;
 }
 
 .boslots {
-    display: flex;
+    display: none;
     flex-direction: column;
     gap: 15px;
 }
