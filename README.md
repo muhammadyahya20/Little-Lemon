@@ -62,7 +62,7 @@ git clone https://github.com/muhammadyahya20/Little-Lemon
 2. Navigate to the project directory:
 
 ```bash
-cd little-lemon
+cd Little-lemon
 ```
 
 3. Install dependencies:
